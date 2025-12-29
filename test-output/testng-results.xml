@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-29T15:23:57 IST" name="Default suite" finished-at="2025-12-29T15:24:53 IST" duration-ms="56119">
+    <groups>
+    </groups>
+    <test started-at="2025-12-29T15:23:57 IST" name="Default test" finished-at="2025-12-29T15:24:53 IST" duration-ms="56119">
+      <class name="com.Csvreader.CSVreader">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.Csvreader.CSVreader@6ed3ccb2]" started-at="2025-12-29T15:23:57 IST" name="setup" finished-at="2025-12-29T15:24:04 IST" duration-ms="7134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="locatorsTestingBlog()[pri:0, instance:com.Csvreader.CSVreader@6ed3ccb2]" started-at="2025-12-29T15:24:04 IST" name="locatorsTestingBlog" finished-at="2025-12-29T15:24:52 IST" duration-ms="48039" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locatorsTestingBlog -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Csvreader.CSVreader@6ed3ccb2]" started-at="2025-12-29T15:24:52 IST" name="tearDown" finished-at="2025-12-29T15:24:53 IST" duration-ms="890" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.Csvreader.CSVreader -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
